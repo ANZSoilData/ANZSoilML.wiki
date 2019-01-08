@@ -1,0 +1,31 @@
+ANZSoilML 2.0.1 has defined a rich and robust conceptual model for the description, sampling and analysis of soils, and
+the modelling of their distribution, productivity or health. The next steps for the ANZSoilML community are to:
+- repackage the data model in a way that separates concepts (the 'data dictionary') from technology (encodings, and
+web services and their APIs)
+- define a modular framework that allows deployment of a range of tools that use technology and data that are
+appropriate to different communities of users
+
+These communities will be varied. They may be made up of any combination (often in the same individual) of:
+-  _data providers_ who must publish and exchange rich, well documented data in a way that preserves the quality of the
+data without the loss of _any_ content
+- _data engineers_ who work with data providers to publish data in ways the meet the needs of users or with users to
+extract and transform data according to their needs
+- _data scientists_ who may need fast access to raw data for models and simulations with optional access to rich
+metadata to help explain anomalies in results; or Semantic Web inferencing tools to discover new patterns in data
+- _web developers_ who need simple, terse and fast interfaces that use widely used and supported technology (ReST, JSON
+etc)
+
+The tentative workplan for 'ANZSoilML 3' involves:
+1. Converting the current GML Application Schema to a technology independent model that can be formally captured using
+Semantic Web data modelling tools and also be published using lightweight web tools
+2. Defining practices for publishing data in a manner best suited to web developers (particularly the use of JSON and
+GeoJSON, and ReSTful interfaces)
+3. The definition of a more advanced, but still relatively simple, delivery mechanism using the O&M data types
+4. An investigation of the most effective way to deliver complex objects (for example a full soil profile description)
+
+This work will begin in January 2019.
+
+> The OGC is conducting the [ELFIE](https://github.com/opengeospatial/ELFIE/) initiative - a series of Interoperability
+> Experiments (IEs) designed to promote web-friendly implementations of linked environmental data. Our vision for
+> ANZSoilML as a usable standard closely aligned with other environmental data standards matches the long term vision
+> for ELFIE. We are active participants and expect to use the findings of ELFIE to design implement and the new version.
