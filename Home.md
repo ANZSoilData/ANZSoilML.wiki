@@ -1,3 +1,5 @@
+> __UNDER CONSTRUCTION__
+
 ANZSoilML is a data model and data exchange standard for soil data - from basic map data to complex databases of soil profiles and observations. The model specifies the set of classes, properties, relationships and supporting
 vocabularies needed to structure digital information used in the Australian and New Zealand soil sciences. It is
 primarily concerned with observed properties of soils and their associated landscape features as specified in the:
