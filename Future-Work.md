@@ -49,7 +49,14 @@ ways that don't require specialist knowledge of tools such as the Unified Modell
 1. Provide machine-readable representations of definitions according to the encoding specifications discussed below.
 
 ### Encoding Specification
-Define an addition set of practices for publishing data in a manner best suited to web developers (particularly the use of JSON and GeoJSON, and ReSTful interfaces).
+#### Motivation
+In addition to the use of GML, we need to define an additional set of practices for publishing data in a manner best suited to other user types. For widespread adoption it is essential that ANZSoilML supports widely used encodings, currently JSON, however there are small, but very important, sets of users that must also be supported.
+
+The XML implementation of ANZSoilML is very tightly bound its conceptual and logical models, and this makes it difficult to implement as the XML is very complex. While the conceptual is complex (it has to be, soils are complex) it does not follow that the XML schema used to encode data is as complex and a simpler XML encoding specification should be provided.
+
+#### Tasks
+1. Support JSON-LD encodings according to ELFIE findings. Requires the creation of JSON-LD [context files](https://json-ld.org/spec/latest/json-ld/#the-context) linked to the ANZSoilML OWL Ontology.
+1. Define a simpler ANZSoilML XML encoding specification by combining classes explicitly defined at a conceptual or logical level in a single XML class if this can be done without loss of information. This is an equivalent practice to the Observations and Measurements virtual typing strategy [OGC10-025r1, section 7.2](http://portal.opengeospatial.org/files/41510).
 
 ### Encoding Profiles
 1. The definition of a more advanced, but still relatively simple, delivery mechanism using the O&M data types
