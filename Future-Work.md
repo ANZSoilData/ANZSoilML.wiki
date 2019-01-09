@@ -17,17 +17,26 @@ metadata to help explain anomalies in results; or Semantic Web inferencing tools
 - _web developers_ who need simple, terse and fast interfaces that use widely used and supported technology (ReST, JSON
 etc)
 
-The tentative workplan for 'ANZSoilML 3' involves:
-1. Converting the current GML Application Schema to a technology independent model that can be formally captured using
-Semantic Web data modelling tools and also be published using lightweight web tools
-2. Defining practices for publishing data in a manner best suited to web developers (particularly the use of JSON and
-GeoJSON, and ReSTful interfaces)
-3. The definition of a more advanced, but still relatively simple, delivery mechanism using the O&M data types
-4. An investigation of the most effective way to deliver complex objects (for example a full soil profile description)
-
-This work will begin in January 2019.
+## Workplan
+Work on 'ANZSoilML 3.0' will begin in January 2019 as part of several projects:
+- [TERN](https://www.tern.org.au/) Soil Data Infrastructure (Australia)
+- Soil CRC [Visualizing Australasian Soils](https://www.soilcrc.com.au/projects-2/#project_2_3_01) (Australia and New Zealand)
+- ACIAR [Pacific Soil Portal](https://www.aciar.gov.au/publication/FS2017-SMCN/2016/014-Soil-management-Pacific-Islands-investigating-nutrient-cycling-and) (Australia and New Zealand)
+- New Zealand [National Soils Data Repository](https://soils.landcareresearch.co.nz/index.php/soil-data/national-soils-data-repository-and-the-national-soils-database/) (New Zealand)
 
 > The OGC is conducting the [ELFIE](https://github.com/opengeospatial/ELFIE/) initiative - a series of Interoperability
 > Experiments (IEs) designed to promote web-friendly implementations of linked environmental data. Our vision for
 > ANZSoilML as a usable standard closely aligned with other environmental data standards matches the long term vision
 > for ELFIE. We are active participants and expect to use the findings of ELFIE to design implement and the new version.
+
+### Refactor GML Application Schema
+Converting the current GML Application Schema to a technology independent model that can be formally captured using
+Semantic Web data modelling tools and also be published using lightweight web tools
+
+### Encoding Specification
+Define an addition set of practices for publishing data in a manner best suited to web developers (particularly the use of JSON and GeoJSON, and ReSTful interfaces).
+
+### Encoding Profiles
+1. The definition of a more advanced, but still relatively simple, delivery mechanism using the O&M data types
+1. An investigation of the most effective way to deliver complex objects (for example a full soil profile description)
+
