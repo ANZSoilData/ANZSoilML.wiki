@@ -8,14 +8,13 @@ web services and their APIs)
 appropriate to different communities of users
 
 These communities will be varied. They may be made up of any combination (often in the same individual) of:
--  _data providers_ who must publish and exchange rich, well documented data in a way that preserves the quality of the
-data without the loss of _any_ content
-- _data engineers_ who work with data providers to publish data in ways the meet the needs of users or with users to
-extract and transform data according to their needs
-- _data scientists_ who may need fast access to raw data for models and simulations with optional access to rich
-metadata to help explain anomalies in results; or Semantic Web inferencing tools to discover new patterns in data
-- _web developers_ who need simple, terse and fast interfaces that use widely used and supported technology (ReST, JSON
-etc)
+- _Data providers_ who must publish and exchange rich, well documented data in a way that preserves the quality of the
+data without the loss of _any_ content.
+- _Data engineers_ who work with data providers to publish data in ways the meet the needs of users or with users to
+extract and transform data according to their needs.
+- _Data and research scientists_ who may need fast access to raw data for models and simulations with optional access to rich metadata to help explain anomalies in results; or Semantic Web inferencing tools to discover new patterns in data.  Traditional data and policy analysts most likely have similar needs.
+- _Web developers_ who need simple, terse and fast interfaces that use widely used and supported technology (ReST, JSON
+etc).
 
 ## Workplan
 Work on 'ANZSoilML 3.0' will begin in January 2019 as part of several projects:
