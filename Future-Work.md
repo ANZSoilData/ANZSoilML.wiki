@@ -52,7 +52,7 @@ ways that don't require specialist knowledge of tools such as the Unified Modell
 #### Motivation
 In addition to the use of GML, we need to define an additional set of practices for publishing data in a manner best suited to other user types. For widespread adoption it is essential that ANZSoilML supports widely used encodings, currently JSON, however there are small, but very important, sets of users that must also be supported.
 
-The XML implementation of ANZSoilML is very tightly bound its conceptual and logical models, and this makes it difficult to implement as the XML is very complex. While the conceptual is complex (it has to be, soils are complex) it does not follow that the XML schema used to encode data is as complex and a simpler XML encoding specification should be provided.
+The XML implementation of ANZSoilML is very tightly bound its conceptual and logical models, and this makes it difficult to implement as the XML is therefore very complex. Little can be done about the complexity of the conceptual model (it needs to be, soils are complex) it does not follow that the XML schema used to encode data is as complex. A simpler XML encoding specification should be provided.
 
 #### Tasks
 1. Support JSON-LD encodings according to ELFIE findings. Requires the creation of JSON-LD [context files](https://json-ld.org/spec/latest/json-ld/#the-context) linked to the ANZSoilML OWL Ontology.
