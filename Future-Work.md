@@ -59,6 +59,10 @@ The XML implementation of ANZSoilML is very tightly bound its conceptual and log
 1. Define a simpler ANZSoilML XML encoding specification by combining classes explicitly defined at a conceptual or logical level in a single XML class if this can be done without loss of information. This is an equivalent practice to the Observations and Measurements virtual typing strategy [OGC10-025r1, section 7.2](http://portal.opengeospatial.org/files/41510).
 
 ### Encoding Profiles
-1. The definition of a more advanced, but still relatively simple, delivery mechanism using the O&M data types
-1. An investigation of the most effective way to deliver complex objects (for example a full soil profile description)
+> A [GML Profile](https://en.wikipedia.org/wiki/Geography_Markup_Language#Profile) is a logical restriction of an application schema. These allow communities refine an implementation by specifying only the parts of the schema they need.
 
+#### Motivation
+Soil data need not be served according to the ANZSoilML XSD. Much of the analysis of soil data only needs values for a few properties at a given sampling location - the Observations and Measurements (O&M) standard meets this need with a simple data model. As no soil-specific classes are used the data can be quickly integrated with other environmental data provided using O&M.
+
+#### Tasks
+1. Define a profile of [Observations and Measurements 2.0](https://www.opengeospatial.org/standards/om) for the provision of soil property data.
