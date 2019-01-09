@@ -18,8 +18,3 @@ aspects of the environment. This means that to effectively describe and model so
 environment may be required, and aggregating these data is much easier if they are delivered in a consistent way. This
 means ANZSoilML has been developed using a policy of re-use - importing and aligning itself with important standards
 for observation and sampling data, geology, groundwater and hydrology.
-
-ANZSoilML was derived from OzSoilML, which was developed in Australia by [CSIRO](https://www.csiro.au/) under the
-auspices of the Australian Collaborative Land Evaluation Program (ACLEP) http://www.clw.csiro.au/aclep/. Later, CSIRO
-worked with New Zealand's [Manaaki Whenua](https://www.landcareresearch.co.nz) to test and refine OZSoilML, this new
-version was rebranded as ANZSoilML.
