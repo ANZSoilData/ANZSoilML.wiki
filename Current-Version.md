@@ -1,8 +1,4 @@
-> __UNDER CONSTRUCTION__
-
-> __Version:__ 2.0.1
-> __Released:__ 2013
-> __Documentation:__ http://anzsoil.org/anzsoilml/
+> __Version:__ 2.0.1 __Released:__ 2013 __Documentation:__ http://anzsoil.org/anzsoilml/
 
 The current version of ANZSoilML is a [Geography Mark-up Language (GML)](https://en.wikipedia.org/wiki/Geography_Markup_Language) [Application Schema](https://en.wikipedia.org/wiki/Geography_Markup_Language#Application_schema).
 This approach involves the definition and provision of
