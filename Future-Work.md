@@ -1,3 +1,5 @@
+> __UNDER CONSTRUCTION__
+
 ANZSoilML 2.0.1 has defined a rich and robust conceptual model for the description, sampling and analysis of soils, and
 the modelling of their distribution, productivity or health. The next steps for the ANZSoilML community are to:
 - repackage the data model in a way that separates concepts (the 'data dictionary') from technology (encodings, and
