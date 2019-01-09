@@ -13,5 +13,13 @@ CSIRO had hoped that an existing soil data exchange standard could be used and u
 - ISO DIS 28258 SoilML ([link](https://www.iso.org/obp/ui/#!iso:std:44595:en))
 - Global Soil Map profile of Observations and Measurements ([link](https://confluence.landcareresearch.co.nz/display/SBINTEROP/GlobalSoilMap.net+Mark-up+Language))
 
-None were appropriate, being insufficiently detailed enough to carry the data required by the Australian Soil and Land Survey Field Handbook. As such a new model was created, however care was taken to use patterns from the above models wherever possible.
+None were appropriate, being insufficiently detailed enough to carry the data required by the Australian Soil and Land Survey Field Handbook. As such a new model was created, however care was taken to use patterns from the above models wherever possible. Furthermore, OzSoilML made extensive use of existing data models from other domains, specifically [Observations and Measurements 2.0 (O&M)](https://en.wikipedia.org/wiki/Observations_and_Measurements) and the [GeoScience Mark-up Language 3.0 (GeoSciML)](https://en.wikipedia.org/wiki/GeoSciML).
 
+## ANZSoilML
+New Zealand's Manaaki Whenua (MW) reviewed OZSoilML as a candidate data exchange model. As it matched the New Zealand Soil Description Handbook well they approached CSIRO with a view to collaborating on future versions. CSIRO agreed and OzSoilML was renamed and subsequently modified:
+- ANZSoilML 1.0.0 was created a simple 'lift and shift' where the model stayed the same but 'Oz' was replaced with 'ANZ'
+- ANZSoilML 2.0.0 was a major revision co-developed by CSIRO and MW based on both parties experience implementing OzSoilML and ANZSoilML Web Feature Services
+- ANZSoilML 2.0.1 was a minor revision where the model was made more permissive (almost no mandatory properties) and MW's work on a [Global Soil Map profile of Observations and Measurements](https://confluence.landcareresearch.co.nz/display/SBINTEROP/GlobalSoilMap.net+Mark-up+Language) was added as a package with ANZSoilML
+
+## OGC Soil Data Interoperability Experiment
+In 2015 the CSIRO, MW, Federation University of Australia and ISRIC World Soil Information lead an OGC Interoperability Experiment ([SoilDataIE (GitHub)](https://github.com/opengeospatial/SoilDataIE)) to attempt to reconcile the data exchange models reviewed for OzSoilML and ANZSoilML. Despite being by far the most comprehensive model, ANZSoilML was not acceptable to IE participants outside of Australia and New Zealand so a limited, alternative model was proposed instead. The rejection of ANZSoilML 2.0.1 is perhaps in part due to the fact that the XML implementation specification for ANZSoilML is complex and difficult to work with. [Future Work] on ANZSoilML aims to learn from this experience.
