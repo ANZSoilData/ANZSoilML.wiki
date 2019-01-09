@@ -16,6 +16,11 @@ extract and transform data according to their needs.
 - _Web developers_ who need simple, terse and fast interfaces that use widely used and supported technology (ReST, JSON
 etc).
 
+The end result of this work should be that an end user is only exposed to the ANZSoilML model in a form that they need. For example:
+- Web developers will only need to work with definitions provided as HTML documents or JSON files.
+- Maintainers of existing systems can continue to work with the GML/XML implementation.
+- Research scientists can use [Semantic Web](https://www.w3.org/2001/sw/wiki/Main_Page) tools.
+
 ## Workplan
 Work on 'ANZSoilML 3.0' will begin in January 2019 as part of several projects:
 - [TERN](https://www.tern.org.au/) Soil Data Infrastructure (Australia)
@@ -24,13 +29,24 @@ Work on 'ANZSoilML 3.0' will begin in January 2019 as part of several projects:
 - New Zealand [National Soils Data Repository](https://soils.landcareresearch.co.nz/index.php/soil-data/national-soils-data-repository-and-the-national-soils-database/) (New Zealand)
 
 > The OGC is conducting the [ELFIE](https://github.com/opengeospatial/ELFIE/) initiative - a series of Interoperability
-> Experiments (IEs) designed to promote web-friendly implementations of linked environmental data. Our vision for
+> Experiments (IEs) designed to establish web-friendly implementations of linked environmental data. Our vision for
 > ANZSoilML as a usable standard closely aligned with other environmental data standards matches the long term vision
 > for ELFIE. We are active participants and expect to use the findings of ELFIE to design implement and the new version.
 
 ### Refactor GML Application Schema
-Converting the current GML Application Schema to a technology independent model that can be formally captured using
-Semantic Web data modelling tools and also be published using lightweight web tools
+#### Motivation
+ANZSoilML 2.0.1 has been developed as a GML Application Schema according to a suite of [ISO/TC 211](https://www.iso.org/committee/54904.html) specifications:
+- [ISO19103](https://wiki.icaci.org/index.php?title=ISO_19103:2015_Geographic_information_-_Conceptual_schema_language) - Conceptual Schema Language
+- [ISO19109](https://wiki.icaci.org/index.php?title=ISO_19109:2015_Geographic_information_-_Rules_for_application_schema) - Rules for Application Schema
+- [ISO19136](https://wiki.icaci.org/index.php?title=ISO_19136:2007_Geographic_information_-_Geography_Markup_Language_(GML)) - Geographic information – Geography Markup Language
+
+We want to compliment this approach by providing versions that have value for other communities and support publication in
+ways that don't require specialist knowledge of tools such as the Unified Modelling Language (UML) and XML Schema Documents (XSD). Also, useful encodings like JSON-LD require models to be defined using the Resource Description Framework (RDF) making the provision of the model as an OWL ontology necessary.
+
+#### Tasks
+1. Create an ANZSoilML [OWL](https://www.w3.org/OWL/) ontology from the ANZSoilML 2.0.1 UML model according to the approach described by BRGM in the first ELFIE Engineering Reporty ([OGC18-097 Annex A](https://github.com/opengeospatial/ELFIE/blob/master/er/annex-a.adoc)).
+1. Publish the ontology in a browsable environment. For example, a tool such as the CSIRO implementation of the [Linked Data Registry](http://registry.it.csiro.au/def/environment/_property).
+1. Provide machine-readable representations of definitions according to the encoding specifications discussed below.
 
 ### Encoding Specification
 Define an addition set of practices for publishing data in a manner best suited to web developers (particularly the use of JSON and GeoJSON, and ReSTful interfaces).
