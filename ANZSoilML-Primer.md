@@ -24,17 +24,17 @@ with other environmental datasets it also imports packages from important standa
 ([Observations and Measurements 2.0 (O&M)](https://en.wikipedia.org/wiki/Observations_and_Measurements)), and geology
 ([GeoScience Mark-up Language 3.0 (GeoSciML)](https://en.wikipedia.org/wiki/GeoSciML)).
 
-![ANZSoilML Packages](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-packages.png)
+![IMAGE: ANZSoilML Packages](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-packages.png)
 
 > A detailed UML model of ANZSoilML 2.0.1 is published in this repository's [archive](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml/html/).
 > 
 > The model is also fully documented in AppInfo elements in the XML Schema Documents
-> - Soil: https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-soil/xsd/anzsoilml-soil.xsd
-> - Soil Sampling: https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-soilsample/xsd/anzsoilml-soilsample.xsd
-> - Soil Landscape (Climate): https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/climate.xsd
-> - Soil Landscape (Human Activity): https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/humanactivity.xsd
-> - Soil Landscape (Vegetation): https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/vegetation.xsd
-> - Global Soil Map: https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-gsm/xsd/anzsoilml-gsm.xsd
+> - Soil: [archive/anzsoilml-soil/xsd/anzsoilml-soil.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-soil/xsd/anzsoilml-soil.xsd)
+> - Soil Sampling: [archive/anzsoilml-soilsample/xsd/anzsoilml-soilsample.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-soilsample/xsd/anzsoilml-soilsample.xsd)
+> - Soil Landscape (Climate): [archive/anzsoilml-landscape/xsd/climate.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/climate.xsd)
+> - Soil Landscape (Human Activity): [archive/anzsoilml-landscape/xsd/humanactivity.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/humanactivity.xsd)
+> - Soil Landscape (Vegetation): [archive/anzsoilml-landscape/xsd/vegetation.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/vegetation.xsd)
+> - Global Soil Map: [archive/anzsoilml-gsm/xsd/anzsoilml-gsm.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-gsm/xsd/anzsoilml-gsm.xsd)
 
 ## Soil
 
