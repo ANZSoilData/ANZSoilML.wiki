@@ -44,7 +44,7 @@ We want to compliment this approach by providing versions that have value for ot
 ways that don't require specialist knowledge of tools such as the Unified Modelling Language (UML) and XML Schema Documents (XSD). Also, useful encodings like JSON-LD require models to be defined using the Resource Description Framework (RDF) making the provision of the model as an OWL ontology necessary.
 
 #### Tasks
-1. Create an ANZSoilML [OWL](https://www.w3.org/OWL/) ontology from the ANZSoilML 2.0.1 UML model according to the approach described by BRGM in the first ELFIE Engineering Reporty ([OGC18-097 Annex A](https://github.com/opengeospatial/ELFIE/blob/master/er/annex-a.adoc)).
+1. Create an ANZSoilML [OWL](https://www.w3.org/OWL/) ontology from the ANZSoilML 2.0.1 UML model according to the approach described by BRGM in the first ELFIE Engineering Report ([OGC18-097 Annex A](https://github.com/opengeospatial/ELFIE/blob/master/er/annex-a.adoc)).
 1. Publish the ontology in a browsable environment. For example, a tool such as the CSIRO implementation of the [Linked Data Registry](http://registry.it.csiro.au/def/environment/_property).
 1. Provide machine-readable representations of definitions according to the encoding specifications discussed below.
 
