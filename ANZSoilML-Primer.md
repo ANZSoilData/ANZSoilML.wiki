@@ -72,6 +72,8 @@ create feature types that provide meta-data about:
 
 This package conforms to version 2.3 of the GlobalSoilMap.net Specifications (http://globalsoilmap.net/specifications).
 
+![IMAGE: ANZSoilML - Global Soil Map](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-gsm.png)
+
 ## Using ANZSoilML
 > Known implementations of ANZSoilML are listed [here](https://github.com/ANZSoilData/ANZSoilML/wiki/Implementations).  
 > Example documents and web service requests are listed [here (pending)](https://c.xkcd.com/random/comic/).
