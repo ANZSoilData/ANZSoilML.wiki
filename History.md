@@ -1,5 +1,3 @@
-> __UNDER CONSTRUCTION__
-
 ANZSoilML was derived from OzSoilML, which was developed in Australia by CSIRO under the auspices of the Australian Collaborative Land Evaluation Program's [ACLEP](http://www.clw.csiro.au/aclep/). Later, CSIRO worked with New Zealand's Manaaki Whenua to test and refine OZSoilML, this new version was re-branded as ANZSoilML.
 
 ## OzSoilML
