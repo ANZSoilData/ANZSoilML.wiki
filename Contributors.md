@@ -9,5 +9,10 @@ research focus or be members of the OGC.
 | Agency | Country | Contact |
 | ------ | ------- | ------- |
 | CSIRO | Australia | [Peter Wilson](https://people.csiro.au/w/p/peter-wilson) |
-| Federation University of Australia | Australia | [Bruce Simons](http://www.cerdi.edu.au/cb_pages/staff.php#bruce_simons) |
+| CSIRO | Australia | Linda Gregory |
+| CSIRO | Australia | [Ross Searle](https://people.csiro.au/S/R/Ross-Searle) |
+| Federation University of Australia | Australia | [Bruce Simons](http://www.cerdi.edu.au/cb_pages/bruce_simons.php) |
+| Federation University of Australia | Australia | [Andrew MacLeod](http://www.cerdi.edu.au/cb_pages/andrew_macleod.php) |
+| Federation University of Australia | Australia | [Peter Dahlhaus](http://www.cerdi.edu.au/cb_pages/peter_dahlhaus.php) |
 | Manaaki Whenua (Landcare Research) | New Zealand | [Alistair Ritchie](https://www.landcareresearch.co.nz/about/people/staff-details?id=cml0Y2hpZWE=) |
+| Manaaki Whenua (Landcare Research) | New Zealand | [David Medyckyj-Scott](https://www.landcareresearch.co.nz/about/people/staff-details?id=bWVkeWNreWotc2NvdHRk) |
