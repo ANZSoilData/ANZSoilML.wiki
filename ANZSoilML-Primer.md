@@ -31,6 +31,7 @@ with other environmental datasets it also imports packages from important standa
 > The model is also fully documented in AppInfo elements in the XML Schema Documents
 > - Soil: [archive/anzsoilml-soil/xsd/anzsoilml-soil.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-soil/xsd/anzsoilml-soil.xsd)
 > - Soil Sampling: [archive/anzsoilml-soilsample/xsd/anzsoilml-soilsample.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-soilsample/xsd/anzsoilml-soilsample.xsd)
+> - Soil Landscape: [archive/anzsoilml-landscape/xsd/soillandscape.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/soillandscape.xsd)
 > - Soil Landscape (Climate): [archive/anzsoilml-landscape/xsd/climate.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/climate.xsd)
 > - Soil Landscape (Human Activity): [archive/anzsoilml-landscape/xsd/humanactivity.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/humanactivity.xsd)
 > - Soil Landscape (Vegetation): [archive/anzsoilml-landscape/xsd/vegetation.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/vegetation.xsd)
