@@ -38,8 +38,8 @@ with other environmental datasets it also imports packages from important standa
 > - Global Soil Map: [archive/anzsoilml-gsm/xsd/anzsoilml-gsm.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-gsm/xsd/anzsoilml-gsm.xsd)
 
 ## Editor's Note
-> In the following sections the text in italics has been copied directly from the schema documents -
-these will be edited to suit a primer document.
+> In the following sections the text in italics has been copied directly from the schema documents - these will be
+edited to suit a primer document.
 
 ## Soil
 *The ANZSoilML_Soil Package contains classes representing notional soil units, soil profiles and soil layers whose complete and precise extent is inferred to exist. Explicit spatial properties are available through association with a SpatialEntity via the AbstractSoil generalization. Soils includes both formal units (i.e. formally adopted and named in the official lexicon) and informal units (i.e. named but not promoted to the lexicon) and unnamed units (i.e. recognisable and described and delineable in the field but not otherwise formalised).*
@@ -63,7 +63,14 @@ these will be edited to suit a primer document.
 ***Vegetation:*** *Package to capture the vegetation species present in the Landscape Equivalent to 'Species' in "Yellow Book".*
 
 ## Global Soil Map
-*The ANZSoilML GlobalSoilMap package is an application of GML/Observations and Measurements (OM) that has been developed by members of the Oceania node of the GlobalSoilMap.net project (http://globalsoilmap.net/). It uses the ANZSoilML extensions of OM to create GML feature types that provide meta-data about:- GSM spatial entities as a special type of ANZSoilML SoilProfile (an OM SF_SpatialSamplingFeature)- The depth intervals as a special type of ANZSoilML SoilLayer (an OM SF_SpatialSamplingFeature)- The predicted values as an om:OM_Measure.This application schema conforms to version 2.3 of the GlobalSoilMap.net Specifications (http://globalsoilmap.net/specifications).*
+The ANZSoilML GlobalSoilMap package is an application Observations and Measurements (O&M) that was been developed by
+members of the Oceania node of the GlobalSoilMap.net project (http://globalsoilmap.net/). It uses extensions of O&M to
+create feature types that provide meta-data about:
+- GSM spatial entities as a special type of ANZSoilML SoilProfile (an O&M SF_SpatialSamplingFeature)
+- The depth intervals as a special type of ANZSoilML SoilLayer (an O&M SF_SpatialSamplingFeature)
+- The predicted values as an om:OM_Measure.
+
+This package conforms to version 2.3 of the GlobalSoilMap.net Specifications (http://globalsoilmap.net/specifications).
 
 ## Using ANZSoilML
 > Known implementations of ANZSoilML are listed [here](https://github.com/ANZSoilData/ANZSoilML/wiki/Implementations).  
