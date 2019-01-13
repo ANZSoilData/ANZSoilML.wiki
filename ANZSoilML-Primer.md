@@ -18,17 +18,20 @@ properties of soils and their associated landscape features as specified in the:
 A.D._ ([Manaaki Whenua Digital Library](http://digitallibrary.landcareresearch.co.nz/cdm/ref/collection/p20022coll14/id/79))
 
 ANZSoilML is subdivided into packages according to the parts of the environment the model describes (soil and
-landscapes) or how soil data are collected and used (soil sampling). An additional package, Global Soil Map (GSM),
-attempts to align the ANZSoilML model with soil property predictions made by the GSM community. To ensure consistency
-with other environmental datasets it also imports packages from important standards for observation and sampling data
-([Observations and Measurements 2.0 (O&M)](https://en.wikipedia.org/wiki/Observations_and_Measurements)), and geology
-([GeoScience Mark-up Language 3.0 (GeoSciML)](https://en.wikipedia.org/wiki/GeoSciML)).
+landscapes) and how soil data are collected and used (soil sampling), with a package of shared components (core) . An
+additional package, Global Soil Map (GSM), attempts to align the ANZSoilML model with soil property predictions made by
+the GSM community. To ensure consistency with other environmental datasets it also imports packages from important
+standards for observation and sampling data ([Observations and Measurements 2.0 (O&M)](https://en.wikipedia.org/wiki/Observations_and_Measurements)),
+and geology ([GeoScience Mark-up Language 3.0 (GeoSciML)](https://en.wikipedia.org/wiki/GeoSciML)).
 
 ![IMAGE: ANZSoilML Packages](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-packages.png)
+
+*Figure: Simplified overview of ANZSoilML (green) and imported (white) packages .*
 
 > A detailed UML model of ANZSoilML 2.0.1 is published in this repository's [archive](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml/html/).
 > 
 > The model is also fully documented in AppInfo elements in the XML Schema Documents
+> - Core: [archive/anzsoilml-core/xsd/anzsoilml-core.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-core/xsd/anzsoilml-core.xsd)
 > - Soil: [archive/anzsoilml-soil/xsd/anzsoilml-soil.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-soil/xsd/anzsoilml-soil.xsd)
 > - Soil Sampling: [archive/anzsoilml-soilsample/xsd/anzsoilml-soilsample.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-soilsample/xsd/anzsoilml-soilsample.xsd)
 > - Soil Landscape: [archive/anzsoilml-landscape/xsd/soillandscape.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/soillandscape.xsd)
@@ -40,6 +43,20 @@ with other environmental datasets it also imports packages from important standa
 ## Editor's Note
 > In the following sections the text in italics has been copied directly from the schema documents - these will be
 edited to suit a primer document.
+
+## Core
+The core package contains a small set of classes that are used by all other ANZSoilML packages:
+- *DepthQuantityRange*: a data type to capture upper (top) and lower (bottom) depth boundary values. Treated as a
+special range value for depths or soil layers, horizons and samples.
+- *LandscapeFeature*: a parent class for all ANZSoilML environmental features (including soils themselves). Provides
+relationships to classes that support mapping (*SpatialEntities*) and annotated relationships (*LandscapeFeatureRelation*).
+- *LandscapeFeatureRelation*: a class that builds spatial, temporal and physical relationships between *LandscapeFeatures*.
+Each participant in a relationship (source and target) can have a specific role (sourceRole and targetRole) according to
+a formal vocabulary.
+
+![IMAGE: ANZSoilML - Core](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-core.png)
+
+*Figure: Simplified overview of ANZSoilML core classes (green).*
 
 ## Soil
 *The ANZSoilML_Soil Package contains classes representing notional soil units, soil profiles and soil layers whose complete and precise extent is inferred to exist. Explicit spatial properties are available through association with a SpatialEntity via the AbstractSoil generalization. Soils includes both formal units (i.e. formally adopted and named in the official lexicon) and informal units (i.e. named but not promoted to the lexicon) and unnamed units (i.e. recognisable and described and delineable in the field but not otherwise formalised).*
@@ -73,6 +90,9 @@ create feature types that provide meta-data about:
 This package conforms to version 2.3 of the GlobalSoilMap.net Specifications (http://globalsoilmap.net/specifications).
 
 ![IMAGE: ANZSoilML - Global Soil Map](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-gsm.png)
+
+*Figure: Simplified overview of ANZSoilML Global Soil Map classes (orange) with related ANZSoilML (green) and*
+*Observations and Measurements (white) classes.*
 
 ## Using ANZSoilML
 > Known implementations of ANZSoilML are listed [here](https://github.com/ANZSoilData/ANZSoilML/wiki/Implementations).  
