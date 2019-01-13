@@ -2,6 +2,7 @@
 
 ## Contents
 > 1. [Introduction](#Introduction)
+> 1. [Core](#Core)
 > 1. [Soil](#Soil)
 > 1. [Soil Sampling](#Soil-Sampling)
 > 1. [Soil Landscapes](#Soil-Landscapes)
@@ -26,7 +27,7 @@ and geology ([GeoScience Mark-up Language 3.0 (GeoSciML)](https://en.wikipedia.o
 
 ![IMAGE: ANZSoilML Packages](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-packages.png)
 
-*Figure: Simplified overview of ANZSoilML (green) and imported (white) packages .*
+**Figure**: Simplified overview of ANZSoilML (green) and imported (white) packages.
 
 > A detailed UML model of ANZSoilML 2.0.1 is published in this repository's [archive](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml/html/).
 > 
@@ -56,7 +57,7 @@ a formal vocabulary.
 
 ![IMAGE: ANZSoilML - Core](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-core.png)
 
-*Figure: Simplified overview of ANZSoilML core classes (green).*
+**Figure**: Simplified overview of ANZSoilML core classes (green).
 
 ## Soil
 *The ANZSoilML_Soil Package contains classes representing notional soil units, soil profiles and soil layers whose complete and precise extent is inferred to exist. Explicit spatial properties are available through association with a SpatialEntity via the AbstractSoil generalization. Soils includes both formal units (i.e. formally adopted and named in the official lexicon) and informal units (i.e. named but not promoted to the lexicon) and unnamed units (i.e. recognisable and described and delineable in the field but not otherwise formalised).*
@@ -91,8 +92,8 @@ This package conforms to version 2.3 of the GlobalSoilMap.net Specifications (ht
 
 ![IMAGE: ANZSoilML - Global Soil Map](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-gsm.png)
 
-*Figure: Simplified overview of ANZSoilML Global Soil Map classes (orange) with related ANZSoilML (green) and*
-*Observations and Measurements (white) classes.*
+**Figure**: Simplified overview of ANZSoilML Global Soil Map classes (orange) with related ANZSoilML (green) and
+Observations and Measurements (white) classes.
 
 ## Using ANZSoilML
 > Known implementations of ANZSoilML are listed [here](https://github.com/ANZSoilData/ANZSoilML/wiki/Implementations).  
