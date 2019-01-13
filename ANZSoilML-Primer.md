@@ -54,6 +54,9 @@ relationships to classes that support mapping (*SpatialEntities*) and annotated 
 - *LandscapeFeatureRelation*: a class that builds spatial, temporal and physical relationships between *LandscapeFeatures*.
 Each participant in a relationship (source and target) can have a specific role (sourceRole and targetRole) according to
 a formal vocabulary.
+- *SpatialEntity*: a class to show the spatial representation of a feature with provenance and accuracy metadata. The
+same feature can have multiple representations, typically for different presentation purposes (e.g. an precise location
+or polygon, or a generalised polygon for a simplified map). Based on the GeoSciML MappedFeature.
 
 ![IMAGE: ANZSoilML - Core](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-core.png)
 
