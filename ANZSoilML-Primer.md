@@ -83,7 +83,7 @@ analytical methods (e.g. New Zealand Soil Bureau Scientific Report 10C, Methods 
   - The *AnalyticalSession* provides information about when and where the analysis was run, including the
   *AnalyticalInstrument* that was used (both the type and also the specific piece of equipment).
 
-![IMAGE: ANZSoilML - Core](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-soil-sample.png)
+![IMAGE: ANZSoilML - Soil Sampling](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-soil-sample.png)
 
 **Figure**: Simplified overview of ANZSoilML sampling classes (green) and imported Observations and Measurements (white)
 and GeoSciML (blue) classes.
@@ -102,6 +102,10 @@ and GeoSciML (blue) classes.
 ***Human Activity:*** *Package to capture anthropogenic impact on the Landscape.*
 
 ***Vegetation:*** *Package to capture the vegetation species present in the Landscape Equivalent to 'Species' in "Yellow Book".*
+
+![IMAGE: ANZSoilML - Landscape](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-landscape-sample.png)
+
+**Figure**: Simplified overview of ANZSoilML landscape classes (green).
 
 ## Global Soil Map
 The ANZSoilML GlobalSoilMap package is an application Observations and Measurements (O&M) that was been developed by
