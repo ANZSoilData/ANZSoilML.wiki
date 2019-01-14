@@ -20,7 +20,7 @@ The end result of this work should be that an end user is only exposed to the AN
 - Research scientists can use [Semantic Web](https://www.w3.org/2001/sw/wiki/Main_Page) tools.
 
 ## Workplan
-Work on 'ANZSoilML 3.0' will begin in January 2019 as part of several projects:
+[Work on 'ANZSoilML 3.0'](https://github.com/ANZSoilData/ANZSoilML/projects/1) will begin in January 2019 as part of several projects:
 - [TERN](https://www.tern.org.au/) Soil Data Infrastructure (Australia)
 - Soil CRC [Visualizing Australasian Soils](https://www.soilcrc.com.au/projects-2/#project_2_3_01) (Australia and New Zealand)
 - ACIAR [Pacific Soil Portal](https://www.aciar.gov.au/publication/FS2017-SMCN/2016/014-Soil-management-Pacific-Islands-investigating-nutrient-cycling-and) (Australia and New Zealand)
