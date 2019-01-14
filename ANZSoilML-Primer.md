@@ -137,6 +137,4 @@ Observations and Measurements (white) classes.
 
 ## Using ANZSoilML
 > Known implementations of ANZSoilML are listed [here](https://github.com/ANZSoilData/ANZSoilML/wiki/Implementations).  
-> Example documents and web service requests are listed [here (pending)](https://c.xkcd.com/random/comic/).
-- GML Documents
-- WFS Services
+> A template implementation, including example documents and web service requests, is [here (pending)](https://c.xkcd.com/random/comic/).
