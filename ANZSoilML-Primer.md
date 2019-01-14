@@ -136,5 +136,10 @@ This package conforms to version 2.3 of the GlobalSoilMap.net Specifications (ht
 Observations and Measurements (white) classes.
 
 ## Using ANZSoilML
-> Known implementations of ANZSoilML are listed [here](https://github.com/ANZSoilData/ANZSoilML/wiki/Implementations).  
-> A template implementation, including example documents and web service requests, is [here (pending)](https://c.xkcd.com/random/comic/).
+[The current version of ANZSoilML](https://github.com/ANZSoilData/ANZSoilML/wiki/Current-Version) can only be formally
+implemented using GML documents provided via links or OGC Web Feature Services. [Future versions](https://github.com/ANZSoilData/ANZSoilML/wiki/Future-Work)
+will support more encodings and access mechanisms.
+
+Known implementations of ANZSoilML are listed [here](https://github.com/ANZSoilData/ANZSoilML/wiki/Implementations).
+
+A set of template implementations, including example documents and data requests, are [here (pending)](https://c.xkcd.com/random/comic/).
