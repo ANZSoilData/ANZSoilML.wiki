@@ -72,7 +72,7 @@ and GeoSciML laboratory analysis classes to capture analytical results and metad
 - *O&M SF_SamplingFeature* extensions provide simple location data about where a sample was taken and 
 analysed at the site (a *SoilSample*); or where a sample was taken for analysis off-site, for example in a lab
 (*SoilSpecimen*) - these also record the location of a sample if it has been archived afterwards.
-- A *SoilProfile* is seen as a special type of sampling feature with data about where it is (*SF_SpatialSamplingFeature*
+- A *SoilProfile* is a special type of sampling feature with data about where it is (*SF_SpatialSamplingFeature*
 properties) and a comprehensive description of the soil (*Soil*). This contrasts with field or laboratory observations
 (*OM_Observations*) that capture values for a single property.
 - *GeoSciML Laboratory Analysis* classes are used to provide metadata about the procedures used to measure soil
@@ -85,7 +85,7 @@ analytical methods (e.g. New Zealand Soil Bureau Scientific Report 10C, Methods 
 
 ![IMAGE: ANZSoilML - Soil Sampling](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-soil-sample.png)
 
-**Figure**: Simplified overview of ANZSoilML sampling classes (green), and imported Observations and Measurements (white)
+**Figure**: Simplified overview of ANZSoilML sampling classes (green) and imported Observations and Measurements (white)
 and GeoSciML (blue) classes.
 
 ## Soil Landscapes
@@ -103,7 +103,7 @@ and GeoSciML (blue) classes.
 
 ***Vegetation:*** *Package to capture the vegetation species present in the Landscape Equivalent to 'Species' in "Yellow Book".*
 
-![IMAGE: ANZSoilML - Landscape](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-landscape-sample.png)
+![IMAGE: ANZSoilML - Landscape](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-landscape.png)
 
 **Figure**: Simplified overview of ANZSoilML landscape classes (green).
 
