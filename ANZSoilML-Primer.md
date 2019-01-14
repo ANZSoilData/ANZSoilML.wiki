@@ -66,7 +66,23 @@ or polygon, or a generalised polygon for a simplified map). Based on the GeoSciM
 **Figure**: Simplified overview of ANZSoilML core classes (green).
 
 ## Soil
-*The ANZSoilML_Soil Package contains classes representing notional soil units, soil profiles and soil layers whose complete and precise extent is inferred to exist. Explicit spatial properties are available through association with a SpatialEntity via the AbstractSoil generalization. Soils includes both formal units (i.e. formally adopted and named in the official lexicon) and informal units (i.e. named but not promoted to the lexicon) and unnamed units (i.e. recognisable and described and delineable in the field but not otherwise formalised).*
+The soils package contains classes for the description and classification of mapped or observed bodies of soil and,
+their component horizons and materials. A large part of the composition model has been adapted from the GeoSciML
+*EarthMaterial* package. The model includes an approach for delivering full soil profiles see [Soil Sampling](#SoilSampling)
+below.
+- The core of the model, *SoilFeatures*, can be broken into the whole *Soil*, the constituent *Horizons* and also their
+surface expression (the *SoilSurface*). All of these features can described, where appropriate with their constituent
+roots, voids and mottles.
+- A details description of the composition of a *SoilFeature* is supported by the *SoilMaterial* composition classes.
+These are derived from the GeoSciML *CompoundMaterial* (an *EarthMaterial* made up of other *EarthMaterials*). The
+*CompoundMaterial* provides of describing particle size and fabric. Not shown in the figures below are a set of
+useful, physical, GeoSciML *EarthMaterials* (*Minerals*, *OrganicMaterial* etc). The *SoilMaterial* itself supports
+the description of a material's consistence, and also the nature of soil structures such as *Peds*, *Segregations* and
+*Cutans*.
+- *SoilFeatures* can be classified using the *SoilClassification*, an annotated reference to a soil classification or
+horizon designation according to a formal taxonomy (e.g. the USDA Soil Taxonomy or the World Reference Base).
+- *SoilFeature* geometries are provided as *SpatialEntities* (for mapped or interpreted distributions) or *SoilSamples*/
+*SoilSpecimens* (for sampling sites).
 
 ![IMAGE: ANZSoilML - Soil](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-soil.png)
 
