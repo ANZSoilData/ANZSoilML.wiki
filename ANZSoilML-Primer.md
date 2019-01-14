@@ -1,5 +1,3 @@
-> __UNDER CONSTRUCTION__
-
 ## Contents
 > 1. [Introduction](#Introduction)
 > 1. [Further Reading](#Further-Reading)
