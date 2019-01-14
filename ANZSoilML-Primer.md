@@ -47,14 +47,14 @@ edited to suit a primer document.
 
 ## Core
 The core package contains a small set of classes that are used by all other ANZSoilML packages:
-- *DepthQuantityRange*: a data type to capture upper (top) and lower (bottom) depth boundary values. Treated as a
+- *DepthQuantityRange* is a data type to capture upper (top) and lower (bottom) depth boundary values. Treated as a
 special range value for depths or soil layers, horizons and samples.
-- *LandscapeFeature*: a parent class for all ANZSoilML environmental features (including soils themselves). Provides
+- *LandscapeFeature* is a parent class for all ANZSoilML environmental features (including soils themselves). Provides
 relationships to classes that support mapping (*SpatialEntities*) and annotated relationships (*LandscapeFeatureRelation*).
 - *LandscapeFeatureRelation*: a class that builds spatial, temporal and physical relationships between *LandscapeFeatures*.
 Each participant in a relationship (source and target) can have a specific role (sourceRole and targetRole) according to
 a formal vocabulary.
-- *SpatialEntity*: a class to show the spatial representation of a feature with provenance and accuracy metadata. The
+- *SpatialEntity* is a class that shows the spatial representation of a feature with provenance and accuracy metadata. The
 same feature can have multiple representations, typically for different presentation purposes (e.g. an precise location
 or polygon, or a generalised polygon for a simplified map). Based on the GeoSciML MappedFeature.
 
@@ -66,7 +66,27 @@ or polygon, or a generalised polygon for a simplified map). Based on the GeoSciM
 *The ANZSoilML_Soil Package contains classes representing notional soil units, soil profiles and soil layers whose complete and precise extent is inferred to exist. Explicit spatial properties are available through association with a SpatialEntity via the AbstractSoil generalization. Soils includes both formal units (i.e. formally adopted and named in the official lexicon) and informal units (i.e. named but not promoted to the lexicon) and unnamed units (i.e. recognisable and described and delineable in the field but not otherwise formalised).*
 
 ## Soil Sampling
-*Package for soil sampling, soil specimens and related observations*
+The soil sampling package is a minimalist extension of Observations and Measurements to capture data about soil sampling
+in the field and the subsequent storage of samples in an archive. The package also documents the use of O&M Observations
+and GeoSciML laboratory analysis classes to capture analytical results and metadata.
+- *O&M SF_SamplingFeature* extensions provide simple location data about where a sample was taken (a *SoilSample*) and 
+analysed at the site, or where a sample was taken for analysis off-site (e.g. in a lab) and, if needed, the location
+where the sample was archived (*SoilSpecimen*). A soil profile (*SoilProfile*) is seen as a special type of sampling
+feature with data about where it is (*SF_SpatialSamplingFeature* properties) and a comprehensive description of the
+soil (*Soil*). This contrasts with field or laboratory observations (*OM_Observations*) that capture values for a single
+property.
+- *GeoSciML Laboratory Analysis* classes are used to provide metadata about the procedures used to measure soil
+properties (*OM_Observation* results). 
+  - The *AnalyticalMethod* is a link to a vocabulary or register of documented
+analytical methods (e.g. New Zealand Soil Bureau Scientific Report 10C, Methods for Physical Analysis of Soils - 
+[Bulk Density](https://www.landcareresearch.co.nz/resources/laboratories/environmental-chemistry-laboratory/services/soil-testing/methods#105)).
+  - The *AnalyticalSession* provides information about when and where the analysis was run, including the
+  *AnalyticalInstrument* that was used (both the type and also specific piece of equipment).
+
+![IMAGE: ANZSoilML - Core](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-core.png)
+
+**Figure**: Simplified overview of ANZSoilML sampling classes (green) and imported Observations and Measurements (white)
+and GeoSciML (blue) classes.
 
 ## Soil Landscapes
 > NOTE: the Soil Landscapes package is intended to be deprecated in the future. It has been created to fill an existing
