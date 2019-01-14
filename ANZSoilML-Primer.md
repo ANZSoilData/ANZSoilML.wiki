@@ -85,7 +85,7 @@ analytical methods (e.g. New Zealand Soil Bureau Scientific Report 10C, Methods 
 
 ![IMAGE: ANZSoilML - Soil Sampling](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-soil-sample.png)
 
-**Figure**: Simplified overview of ANZSoilML sampling classes (green) and imported Observations and Measurements (white)
+**Figure**: Simplified overview of ANZSoilML sampling classes (green), and imported Observations and Measurements (white)
 and GeoSciML (blue) classes.
 
 ## Soil Landscapes
