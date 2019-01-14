@@ -68,6 +68,15 @@ or polygon, or a generalised polygon for a simplified map). Based on the GeoSciM
 ## Soil
 *The ANZSoilML_Soil Package contains classes representing notional soil units, soil profiles and soil layers whose complete and precise extent is inferred to exist. Explicit spatial properties are available through association with a SpatialEntity via the AbstractSoil generalization. Soils includes both formal units (i.e. formally adopted and named in the official lexicon) and informal units (i.e. named but not promoted to the lexicon) and unnamed units (i.e. recognisable and described and delineable in the field but not otherwise formalised).*
 
+![IMAGE: ANZSoilML - Soil](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-soil.png)
+
+**Figure**: Simplified overview of ANZSoilML soil classes (green) and imported GeoSciML (blue) classes. See the next
+figure for an expanded view of the soil composition *SoilMaterial* class and its context.
+
+![IMAGE: ANZSoilML - Soil (Composition)](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-soil-composition.png)
+
+**Figure**: Simplified overview of ANZSoilML soil composition classes (green) and imported GeoSciML (blue) classes.
+
 ## Soil Sampling
 The soil sampling package is a minimalist extension of Observations and Measurements to capture data about soil sampling
 in the field and the subsequent storage of samples in an archive. The package also documents the use of O&M Observations
@@ -115,9 +124,9 @@ what impacts these have had in terms of the land cover and disturbance of a site
 The ANZSoilML GlobalSoilMap package is an application Observations and Measurements (O&M) that was been developed by
 members of the Oceania node of the GlobalSoilMap.net project (http://globalsoilmap.net/). It uses extensions of O&M to
 create feature types that provide meta-data about:
-- GSM spatial entities as a special type of ANZSoilML SoilProfile (an O&M SF_SpatialSamplingFeature)
-- The depth intervals as a special type of ANZSoilML SoilLayer (an O&M SF_SpatialSamplingFeature)
-- The predicted values as an om:OM_Measure.
+- GSM spatial entities as a special type of ANZSoilML SoilProfile (an O&M *SF_SpatialSamplingFeature*)
+- The depth intervals as a special type of ANZSoilML SoilLayer (an O&M *SF_SpatialSamplingFeature*)
+- The predicted values as an O&M *OM_Measure*.
 
 This package conforms to version 2.3 of the GlobalSoilMap.net Specifications (http://globalsoilmap.net/specifications).
 
