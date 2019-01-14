@@ -2,6 +2,7 @@
 
 ## Contents
 > 1. [Introduction](#Introduction)
+> 1. [Further Reading](#Further-Reading)
 > 1. [Core](#Core)
 > 1. [Soil](#Soil)
 > 1. [Soil Sampling](#Soil-Sampling)
@@ -30,17 +31,18 @@ and geology ([GeoScience Mark-up Language 3.0 (GeoSciML)](https://en.wikipedia.o
 **Figure**: Simplified overview of ANZSoilML (green) packages, and imported Observations and Measurements (white) and
 GeoSciML (blue) packages.
 
-> A detailed UML model of ANZSoilML 2.0.1 is published in this repository's [archive](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml/html/).
-> 
-> The model is also fully documented in AppInfo elements in the XML Schema Documents
-> - Core: [archive/anzsoilml-core/xsd/anzsoilml-core.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-core/xsd/anzsoilml-core.xsd)
-> - Soil: [archive/anzsoilml-soil/xsd/anzsoilml-soil.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-soil/xsd/anzsoilml-soil.xsd)
-> - Soil Sampling: [archive/anzsoilml-soilsample/xsd/anzsoilml-soilsample.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-soilsample/xsd/anzsoilml-soilsample.xsd)
-> - Soil Landscape: [archive/anzsoilml-landscape/xsd/soillandscape.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/soillandscape.xsd)
-> - Soil Landscape (Climate): [archive/anzsoilml-landscape/xsd/climate.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/climate.xsd)
-> - Soil Landscape (Human Activity): [archive/anzsoilml-landscape/xsd/humanactivity.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/humanactivity.xsd)
-> - Soil Landscape (Vegetation): [archive/anzsoilml-landscape/xsd/vegetation.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/vegetation.xsd)
-> - Global Soil Map: [archive/anzsoilml-gsm/xsd/anzsoilml-gsm.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-gsm/xsd/anzsoilml-gsm.xsd)
+## Further Reading
+A detailed UML model of ANZSoilML 2.0.1 is published in this repository's [archive](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml/html/).
+
+The model is also fully documented in AppInfo elements in the XML Schema Documents
+- Core: [archive/anzsoilml-core/xsd/anzsoilml-core.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-core/xsd/anzsoilml-core.xsd)
+- Soil: [archive/anzsoilml-soil/xsd/anzsoilml-soil.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-soil/xsd/anzsoilml-soil.xsd)
+- Soil Sampling: [archive/anzsoilml-soilsample/xsd/anzsoilml-soilsample.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-soilsample/xsd/anzsoilml-soilsample.xsd)
+- Soil Landscape: [archive/anzsoilml-landscape/xsd/soillandscape.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/soillandscape.xsd)
+- Soil Landscape (Climate): [archive/anzsoilml-landscape/xsd/climate.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/climate.xsd)
+- Soil Landscape (Human Activity): [archive/anzsoilml-landscape/xsd/humanactivity.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/humanactivity.xsd)
+- Soil Landscape (Vegetation): [archive/anzsoilml-landscape/xsd/vegetation.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/vegetation.xsd)
+- Global Soil Map: [archive/anzsoilml-gsm/xsd/anzsoilml-gsm.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-gsm/xsd/anzsoilml-gsm.xsd)
 
 ## Editor's Note
 > In the following sections the text in italics has been copied directly from the schema documents - these will be
@@ -90,19 +92,20 @@ analytical methods (e.g. New Zealand Soil Bureau Scientific Report 10C, Methods 
 and GeoSciML (blue) classes.
 
 ## Soil Landscapes
-> NOTE: the Soil Landscapes package is intended to be deprecated in the future. It has been created to fill an existing
-> gap but the ANZSoilML community hope it can be replaced by models created be experts in the appropriate domains
-> (climatologist, geomorphologists and so on).
+> NOTE: the Soil Landscapes package is intended to be partly or wholly deprecated in the future. It has been created to
+> fill an existing gap but the ANZSoilML community hope it can be replaced by models created be experts in the
+> appropriate domains (climatologists, ecologists, Randian epistemologists, geomorphologists and so on).
 
-*Package to capture Landscape properties associated with Soils*
-
-***Soil Landscape:*** *Package to keep Landscape and Landform related Classes and Properties (including stream channel information) together*
-
-***Climate:*** *Climate related classes.*
-
-***Human Activity:*** *Package to capture anthropogenic impact on the Landscape.*
-
-***Vegetation:*** *Package to capture the vegetation species present in the Landscape Equivalent to 'Species' in "Yellow Book".*
+The soil landscape packages provide the classes necessary to capture the landscape observations needed to properly
+describe a soil site.
+- The *SoilLandscape* captures the physical character of the landscape and the nature of processes that affect it.
+Physical characteristics include nature and composition of the *Landform* and *LandSurface* - (geo)morphology, relief at
+micro and macro scales etc captured as observations (e.g. slope and aspect) or according to a classification system
+(e.g. landform pattern). Processes cover events that change the land surface (channel development/erosion/flooding.)
+- The *Climate* package supports descriptions of the climate at the site (e.g. annual rainfall and temperature extremes).
+- *HumanActivity* captures the land use and management practices that were in place around a soil site, and when, and
+what impacts these have had in terms of the land cover and disturbance of a site.
+- The *Vegetation* package captures type type, nature, abundance and distribution of vegetation at a site.
 
 ![IMAGE: ANZSoilML - Landscape](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-landscape.png)
 
