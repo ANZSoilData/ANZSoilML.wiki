@@ -27,7 +27,8 @@ and geology ([GeoScience Mark-up Language 3.0 (GeoSciML)](https://en.wikipedia.o
 
 ![IMAGE: ANZSoilML Packages](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-packages.png)
 
-**Figure**: Simplified overview of ANZSoilML (green) and imported (white) packages.
+**Figure**: Simplified overview of ANZSoilML (green) packages, and imported Observations and Measurements (white) and
+GeoSciML (blue) packages.
 
 > A detailed UML model of ANZSoilML 2.0.1 is published in this repository's [archive](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml/html/).
 > 
