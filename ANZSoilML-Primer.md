@@ -69,21 +69,21 @@ or polygon, or a generalised polygon for a simplified map). Based on the GeoSciM
 The soil sampling package is a minimalist extension of Observations and Measurements to capture data about soil sampling
 in the field and the subsequent storage of samples in an archive. The package also documents the use of O&M Observations
 and GeoSciML laboratory analysis classes to capture analytical results and metadata.
-- *O&M SF_SamplingFeature* extensions provide simple location data about where a sample was taken (a *SoilSample*) and 
-analysed at the site, or where a sample was taken for analysis off-site (e.g. in a lab) and, if needed, the location
-where the sample was archived (*SoilSpecimen*). A soil profile (*SoilProfile*) is seen as a special type of sampling
-feature with data about where it is (*SF_SpatialSamplingFeature* properties) and a comprehensive description of the
-soil (*Soil*). This contrasts with field or laboratory observations (*OM_Observations*) that capture values for a single
-property.
+- *O&M SF_SamplingFeature* extensions provide simple location data about where a sample was taken and 
+analysed at the site (a *SoilSample*); or where a sample was taken for analysis off-site, for example in a lab
+(*SoilSpecimen*) - these also record the location of a sample if it has been archived afterwards.
+- A *SoilProfile* is seen as a special type of sampling feature with data about where it is (*SF_SpatialSamplingFeature*
+properties) and a comprehensive description of the soil (*Soil*). This contrasts with field or laboratory observations
+(*OM_Observations*) that capture values for a single property.
 - *GeoSciML Laboratory Analysis* classes are used to provide metadata about the procedures used to measure soil
 properties (*OM_Observation* results). 
   - The *AnalyticalMethod* is a link to a vocabulary or register of documented
 analytical methods (e.g. New Zealand Soil Bureau Scientific Report 10C, Methods for Physical Analysis of Soils - 
 [Bulk Density](https://www.landcareresearch.co.nz/resources/laboratories/environmental-chemistry-laboratory/services/soil-testing/methods#105)).
   - The *AnalyticalSession* provides information about when and where the analysis was run, including the
-  *AnalyticalInstrument* that was used (both the type and also specific piece of equipment).
+  *AnalyticalInstrument* that was used (both the type and also the specific piece of equipment).
 
-![IMAGE: ANZSoilML - Core](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-core.png)
+![IMAGE: ANZSoilML - Core](https://anzsoildata.github.io/ANZSoilML/wiki/anzsoilml-primer-package-soil-sample.png)
 
 **Figure**: Simplified overview of ANZSoilML sampling classes (green) and imported Observations and Measurements (white)
 and GeoSciML (blue) classes.
