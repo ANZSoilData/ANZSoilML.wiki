@@ -42,10 +42,6 @@ The model is also fully documented in AppInfo elements in the XML Schema Documen
 - Soil Landscape (Vegetation): [archive/anzsoilml-landscape/xsd/vegetation.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-landscape/xsd/vegetation.xsd)
 - Global Soil Map: [archive/anzsoilml-gsm/xsd/anzsoilml-gsm.xsd](https://anzsoildata.github.io/ANZSoilML/archive/2.0.1/anzsoilml-gsm/xsd/anzsoilml-gsm.xsd)
 
-## Editor's Note
-> In the following sections the text in italics has been copied directly from the schema documents - these will be
-edited to suit a primer document.
-
 ## Core
 The core package contains a small set of classes that are used by all other ANZSoilML packages:
 - *DepthQuantityRange* is a data type to capture upper (top) and lower (bottom) depth boundary values. Treated as a
@@ -73,7 +69,7 @@ surface expression (the *SoilSurface*). All of these features can described, whe
 roots, voids and mottles.
 - A details description of the composition of a *SoilFeature* is supported by the *SoilMaterial* composition classes.
 These are derived from the GeoSciML *CompoundMaterial* (an *EarthMaterial* made up of other *EarthMaterials*). The
-*CompoundMaterial* provides of describing particle size and fabric. Not shown in the figures below are a set of
+*CompoundMaterial* provides ways of describing particle size and fabric. Not shown in the figures below are a set of
 useful, physical, GeoSciML *EarthMaterials* (*Minerals*, *OrganicMaterial* etc). The *SoilMaterial* itself supports
 the description of a material's consistence, and also the nature of soil structures such as *Peds*, *Segregations* and
 *Cutans*.
