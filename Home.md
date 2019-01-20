@@ -1,13 +1,13 @@
 ## Site map
 | Page | Description |
 | ---- | ----------- |
-| [ANZSoilML Primer](../ANZSoilML-Primer) | A high-level overview of the organisation of the ANZSoilML information model. |
-| [Contributors](../Contributors)| A list of active contributors to the ANZSoilML project. |
-| [Current Version](../Current-Version) | Details of the current released version of ANZSoilML. |
-| [Future Work](../Future-Work) | The rationale and description of planned work for ANZSoilML. |
-| [History](../History) | A history of the ANZSoilML project so the right people can be blamed for the right things. |
-| [Implementations](../Implementations) | A list of known, production, implementations of the ANZSoilML model. |
-| [Vocabularies](../Vocabularies) | An overview of ANZSoilML vocabularies of soil and terrain terms. |
+| [ANZSoilML Primer](wiki/ANZSoilML-Primer) | A high-level overview of the organisation of the ANZSoilML information model. |
+| [Contributors](wiki/Contributors)| A list of active contributors to the ANZSoilML project. |
+| [Current Version](wiki/Current-Version) | Details of the current released version of ANZSoilML. |
+| [Future Work](wiki/Future-Work) | The rationale and description of planned work for ANZSoilML. |
+| [History](wiki/History) | A history of the ANZSoilML project so the right people can be blamed for the right things. |
+| [Implementations](wiki/Implementations) | A list of known, production, implementations of the ANZSoilML model. |
+| [Vocabularies](wiki/Vocabularies) | An overview of ANZSoilML vocabularies of soil and terrain terms. |
 
 ## Overview
 ANZSoilML is a data model and data exchange standard for soil data - from basic map data to complex databases of soil profiles and observations. The model specifies the set of classes, properties, relationships and supporting
