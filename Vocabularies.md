@@ -10,6 +10,6 @@ For true interoperability, ANZSoilML depends on the use of shared set of vocabul
 1. Soil vocabularies can change at a different rate to the information model. Managing the two separately is much easier and ensures a new or modified vocabulary will not force a schema version change.
 1. The soil vocabularies can be used outside the scope of ANZSoilML, for example in:
     1. another information model or application schema (for example Observations and Measurements);
-    1. another technology stack, such as an HTML website where formal terms could be embedded using links to authoritative vocabularies.
+    1. another technology stack, such as an HTML website (formal terms could be embedded using links to authoritative vocabularies) or a database look-up table.
 
 > According to widespread practice, including in partner earth science communities, ANZSoilML vocabularies are managed using Semantic Web technologies ([SKOS](https://en.wikipedia.org/wiki/Simple_Knowledge_Organization_System) terms in a [Linked Data](https://en.wikipedia.org/wiki/Linked_data) [Registry](http://ukgovld.github.io/ukgovldwg/guides/registry.html)). 
